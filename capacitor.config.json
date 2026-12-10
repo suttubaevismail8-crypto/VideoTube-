@@ -1,0 +1,6 @@
+{
+  "appId": "com.videotube.app",
+  "appName": "VideoTube",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
